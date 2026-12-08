@@ -1,6 +1,6 @@
 [README.txt](https://github.com/user-attachments/files/36013706/README.txt)
 # 微信电脑版通话自动录音工具 (WeChat Call Recorder)
-(有时候连着耳机接听微信电话也来不及开录屏软件录音了，我直接vibecoding一件开箱直录)
+(有时候连着耳机接听微信电话也来不及开录屏软件录音了，此神器无需安装点击直录)
 一款轻量级、低功耗的 Windows 桌面端微信通话自动录音工具。基于系统底层 WASAPI 环回采集技术，无需修改或注入微信进程，安全无封号风险。
 
 ## 核心特性
